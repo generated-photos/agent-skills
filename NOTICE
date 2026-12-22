@@ -1,0 +1,18 @@
+Generated Photos — Agent Skills
+Copyright (c) 2026 Generated Media, Inc. (https://generated.photos)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+"Generated Photos" is a trademark of Generated Media, Inc. This license does
+not grant rights to use the Generated Photos name or logos.
+
+The Apache-2.0 license covers this repository (the skills and their packaging).
+It does not cover the images served by the Generated Photos API, which come under
+the Generated Photos terms — see https://generated.photos/terms-and-conditions.
+Those terms do not allow compiling datasets, or caching or downloading the
+images as files. Images purchased through the API at 1024x1024 px may be used
+to train, fine-tune and evaluate AI models; 256 px preview links are for
+display only.
+
+The packaging checks in .github/scripts are adapted from icons8/agent-skills
+(Apache-2.0, Copyright (c) 2026 Icons8 LLC).

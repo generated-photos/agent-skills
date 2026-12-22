@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "generated-photos": {
+      "type": "http",
+      "url": "https://mcp.generated.photos/mcp/"
+    }
+  }
+}

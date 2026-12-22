@@ -1,0 +1,33 @@
+{
+  "name": "generated-photos",
+  "displayName": "Generated Photos",
+  "description": "AI-generated faces and full-body people for mockups, team pages and demo data. The same person stays on every screen. No real person is behind any image.",
+  "version": "0.1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Generated Photos",
+    "url": "https://generated.photos"
+  },
+  "homepage": "https://developers.generated.photos",
+  "privacyPolicyUrl": "https://generated.photos/privacy-policy",
+  "termsOfServiceUrl": "https://generated.photos/terms-and-conditions",
+  "supportUrl": "https://intercom.help/generated-photos/en/",
+  "documentationUrl": "https://github.com/generated-photos/agent-skills#readme",
+  "repository": "https://github.com/generated-photos/agent-skills",
+  "keywords": [
+    "generated-photos",
+    "synthetic-faces",
+    "ai-generated",
+    "avatars",
+    "headshots",
+    "people",
+    "mockup",
+    "demo-data",
+    "mcp",
+    "generated-photos-api",
+    "full-body-humans",
+    "test-data",
+    "claude-code"
+  ]
+}

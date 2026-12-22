@@ -1,0 +1,16 @@
+{
+  "name": "generated-photos",
+  "owner": {
+    "name": "Generated Photos"
+  },
+  "metadata": {
+    "description": "Generated Photos agent skills"
+  },
+  "plugins": [
+    {
+      "name": "generated-photos",
+      "source": "./",
+      "description": "AI-generated faces and full-body people for mockups, team pages and demo data. The same person stays on every screen. No real person is behind any image."
+    }
+  ]
+}

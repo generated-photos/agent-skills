@@ -1,0 +1,44 @@
+{
+  "name": "generated-photos",
+  "version": "0.1.0",
+  "description": "AI-generated faces and full-body people for mockups, team pages and demo data. The same person stays on every screen. No real person is behind any image.",
+  "author": {
+    "name": "Generated Photos",
+    "url": "https://generated.photos"
+  },
+  "homepage": "https://developers.generated.photos",
+  "repository": "https://github.com/generated-photos/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "generated-photos",
+    "synthetic-faces",
+    "ai-generated",
+    "avatars",
+    "headshots",
+    "people",
+    "mockup",
+    "demo-data",
+    "mcp",
+    "generated-photos-api",
+    "full-body-humans",
+    "test-data",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Generated Photos",
+    "shortDescription": "Synthetic faces and full-body humans for mockups, test data and demos",
+    "longDescription": "Turns the Generated Photos MCP server into a workflow with judgement. Lists the people a layout needs before searching, reads the real filter values, groups slots so one search serves several of them, shows a contact sheet built from the returned links, and keeps each chosen person in generated-photos.json so the same face appears on every screen and in the next session. Faces for demo and test records are matched to the fields the records hold, with no face used twice. A photo you already host can be matched to synthetic look-alikes.\n\nEvery image is AI-generated and no real person is behind it. The skills put the links in as returned and never download the files, and they say what a picture is: a synthetic person for a mockup or a placeholder, not a real customer or employee.",
+    "developerName": "Generated Photos",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "category": "Productivity",
+    "websiteURL": "https://developers.generated.photos",
+    "defaultPrompt": [
+      "Fill the About page of this mockup with a team of six synthetic people.",
+      "Give every user in seed/users.json a face that matches their gender and age group.",
+      "Find synthetic look-alikes of the portrait at this web address for my pitch deck."
+    ]
+  }
+}

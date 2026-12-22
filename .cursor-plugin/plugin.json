@@ -1,0 +1,28 @@
+{
+  "name": "generated-photos",
+  "displayName": "Generated Photos",
+  "version": "0.1.0",
+  "description": "AI-generated faces and full-body people for mockups, team pages and demo data. The same person stays on every screen. No real person is behind any image.",
+  "author": {
+    "name": "Generated Photos"
+  },
+  "homepage": "https://developers.generated.photos",
+  "repository": "https://github.com/generated-photos/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "generated-photos",
+    "synthetic-faces",
+    "ai-generated",
+    "avatars",
+    "headshots",
+    "people",
+    "mockup",
+    "demo-data",
+    "mcp",
+    "generated-photos-api",
+    "full-body-humans",
+    "test-data",
+    "claude-code"
+  ],
+  "logo": ".claude-plugin/icon.svg"
+}

@@ -1,0 +1,9 @@
+.DS_Store
+*.skill
+__pycache__/
+*.pyc
+/tmp/
+evals/
+.claude/
+docs/
+DRAFT-NOTES.md

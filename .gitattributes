@@ -1,0 +1,3 @@
+* -text
+# Binary: no conversion, no textual diff or merge. The icon is rendered from icon.svg.
+*.png binary
